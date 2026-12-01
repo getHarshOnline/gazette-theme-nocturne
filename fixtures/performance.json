@@ -5,7 +5,7 @@
       "[data-gazette-component='painted-film']"
     ],
     "minimumRegions": 1,
-    "framePattern": "/f[0-9]+\\.webp$",
+    "framePattern": "/f[0-9]+(?:\\.webp|\\.compact\\.avif)$",
     "labelAttribute": "data-scene"
   }
 }

@@ -10,7 +10,7 @@ The painted passage uses the `painted-*` components. The workspace binds `shared
 | --- | --- |
 | `painted-film` | A scene selected by `scene`: `opening`, `encounter` or `coda`, containing its native account. |
 | `painted-beat`, `painted-copy`, `painted-still` | The scene’s reading beat, copy and still image. The still and text remain a complete account without the enhanced player. |
-| `painted-frames` | Frame links grouped by required `variant`: `landscape` or `portrait`. |
+| `painted-frames` | Frame links grouped by required `variant`: `landscape` or `portrait`. Select the compact rendition with `compact: true`. |
 | `painted-interval` | Paired verse by default, or `treatment: closing` for the closing invitation without its decorative seal. |
 | `painted-gallery`, `painted-plate`, `painted-caption` | Alternating studies and their captions. A plate may supply positive `width` and `height` together to preserve the source ratio. |
 | `painted-study` | The `forest` or `city` scene, with its native content and source-owned film record. These are component selectors, not claims about story canon. |
