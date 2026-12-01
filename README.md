@@ -10,7 +10,7 @@ The [presentation package](presentation.toml) extends `gazette-theme-base`; `des
 
 Bind `theme:nocturne`, `theme:base` and the resources declared by `presentation.toml` in a Gazette workspace. This is a theme package, not a standalone site. Gazette’s `docs/theme-reference.md` explains the package contract; Base’s `docs/start-a-world.md` explains fixture bindings and its README gives the shared verification command.
 
-Change values in `design-tokens`, then run that repository’s `npm run build`, `npm run capture` and `npm run check:captures`. [Token provenance](tokens/SOURCE.md) and [font provenance](fonts/SOURCE.md) record the captured inputs and licences. Reading, italic, system and wide Anybody display faces are delivered as WOFF2 resources.
+Change values in `design-tokens`, then run that repository’s `npm run build`, `npm run capture` and `npm run check:captures`. [Token sources](tokens/SOURCE.md) and [font sources](fonts/SOURCE.md) record where the captured inputs come from and their licences. Reading, italic, system and wide Anybody display faces are delivered as WOFF2 resources.
 
 After a presentation change, inspect the composed page in light and dark, with normal and reduced motion, at wide and handheld widths. Walk the whole opening forward, backward and through interrupted transitions; inspect its native storyboard and opened navigation. A passing build does not establish scene continuity or design acceptance. [AGENTS.md](AGENTS.md) identifies the working rules.
 

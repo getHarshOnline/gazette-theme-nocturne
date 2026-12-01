@@ -1,4 +1,4 @@
-These Latin WOFF2 subsets are captured unchanged for local development. The intended display widths are supplied by the variable faces; browser selection and full publication glyph coverage remain to be checked.
+These Latin WOFF2 subsets are captured unchanged for local development. The variable faces supply the intended display widths. Browser selection and glyph coverage across a whole publication are not checked yet.
 
 Instrument Sans is the unchanged Latin subset and licence captured in Carrier. Source: https://fonts.gstatic.com/s/instrumentsans/v4/pxiTypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr0SZe1ZuWi3g.woff2.
 

@@ -22,21 +22,21 @@ Each scene completes its action and reading before departure. Image boundaries d
 
 The source owner supplies the edit, layers and words. Base supplies reversible playback, text progression and bounded scene boxes. Reduced motion, short screens and failed decoding expose the complete native storyboard. Optical controls preserve orientation over bright artwork without an opaque page-wide header.
 
-The earlier single-doorway assembly is no longer the selected Home; the `painted-*` components carry the current composition. The [composition guide](docs/compositions.md) explains those components and their source bindings.
+The `painted-*` components carry the Home composition. The [composition guide](docs/compositions.md) explains those components and their source bindings.
 
 ## Axes
 
-These nine directions describe the world’s design, not nine completed interactive effects. Today’s implementation supplies plum stock, grain over the scene, wide Anybody display type, low figure and shell rules, spaced figures and captions, and the pale-plum focus glow. The scene uses authored layers and timing. Concentric horizon fields, rocking scene plates and spreading emulsion remain candidates below; token names alone do not establish that they have been drawn.
+These nine directions describe the world’s design. The theme draws plum stock, grain over the scene, wide Anybody display type, low figure and shell rules, spaced figures and captions, and the pale-plum focus glow. The scene uses authored layers and timing. Concentric horizon fields, rocking scene plates and spreading emulsion have token names and remain candidates, described under [Not yet drawn](#not-yet-drawn).
 
 | Axis | Present expression | Values and remaining design |
 | --- | --- | --- |
-| Material character | Dark plum stock carries reading; pale plum-grey gives the light expression. Scene imagery has the photographic, film-like quality called emulsion. | `world.*.paper`, `world.*.sheet`, `world.*.tint`, `world.*.metal`; `world.material.emulsion` describes the intended material, not an independent renderer. |
+| Material character | Dark plum stock carries reading; pale plum-grey gives the light expression. Scene imagery has the photographic, film-like quality called emulsion. | `world.*.paper`, `world.*.sheet`, `world.*.tint`, `world.*.metal`; `world.material.emulsion` names the intended material and has no renderer of its own. |
 | Raster and texture | Fine photographic grain lies over the scene, without a grid or lines. It must leave words clear. | `world.material.raster.opacity` is used by the scene grain. Pitch and `material.emulsion.grain` describe the intended grain structure. |
-| Geometry | Long low rules, negative space and the crescent mark carry the horizon idea. Figures and the command surface end on a lower rule. | `world.*.line`, `world.*.strong-line`. Concentric tilted ellipses remain undrawn; `world.geometry.plate-edge` does not itself draw a plate. |
+| Geometry | Long low rules, negative space and the crescent mark carry the horizon idea. Figures and the command surface end on a lower rule. | `world.*.line`, `world.*.strong-line`. Concentric tilted ellipses remain undrawn; `world.geometry.plate-edge` draws no plate by itself. |
 | Display inflection | Wide Anybody display type gives the opening its distant, patient voice. Numbering and small entry figures use the system voice. | `world.type.display.family`, `.width`, `.weight`, `world.type.numeric.family`, `world.type.system.case`. |
 | Figure rhythm | Figures retain their complete contents at reading scale, with wide intervals beside prose rather than a data band. Captions keep their own gap. | `world.figure.interval` and `world.figure.caption.gap` are read by the world stylesheet. `world.figure.scale-step` has no current reader. |
-| Emission hue and spectral light | Pale-plum glow marks focused navigation and index links. Light stays at the boundary, clear of text. Scene light follows the authored setting. | `world.illumination.emission` and `.emission-spread` supply the glow. Wider halation at a future scene peak remains a design permission, not a completed effect. |
-| Crop behaviour | The opening can fill the view; gallery plates preserve their supplied ratio and keep the whole image. | `world.crop.bleed` expresses the intended permission for marginless scene plates; it is not a current layout control. |
+| Emission hue and spectral light | Pale-plum glow marks focused navigation and index links. Light stays at the boundary, clear of text. Scene light follows the authored setting. | `world.illumination.emission` and `.emission-spread` supply the glow. Wider halation at a future scene peak is a design permission and has not been drawn. |
+| Crop behaviour | The opening can fill the view; gallery plates preserve their supplied ratio and keep the whole image. | `world.crop.bleed` holds the intended permission for marginless scene plates and no layout reads it. |
 | Optical depth | Source-owned layers establish scene depth and preserve a familiar anchor as the view changes. Optical controls separate their surface from the art without moving text. | The proposed four receding interface planes, soft casts and `world.depth.*` values are not a separate implemented field. |
 | Expressive motion curve | The scene’s edit determines its action and painted joins. Base applies the shared expressive timing roles for interface response. | `world.motion.expressive-easing`, `.expressive-scale` and `.decay`. The intended interface curve is slow, with a small overshoot and long settling; any future optical drift follows explicit attention, not ambient movement. |
 
@@ -52,7 +52,7 @@ The slow curve and pale-plum emission describe interface inquiry, not every char
 
 ## States and contexts
 
-- **Dark:** the default is deep, grained and cinematic, with its own plum stock. Reading and controls remain clear over each actual surface; the proposed four-plane field does not stand in for this check.
+- **Dark:** the default is deep, grained and cinematic, with its own plum stock. Reading and controls remain clear over each surface the page actually draws.
 - **Dark reduced:** complete views preserve the familiar anchor and the unexpected relationship without drift or camera travel. Boundary light and material carry a scene peak without obscuring human particulars. A future ring field must have a complete still too.
 - **Light:** a pale plum-grey stock with the same horizon geometry, width and grain; the world does not collapse into its siblings when light is chosen.
 - **Light reduced:** complete views retain the same recognition on pale stock; a quiet bloom marks held state. Graphic depth, deliberate colour and the authored interval carry the passage.
@@ -66,7 +66,7 @@ The slow curve and pale-plum emission describe interface inquiry, not every char
 
 Base’s `docs/page-families.md` governs component responsibilities and responsive continuity. Dark-first reading keeps corpus position, local navigation and source apparatus legible without atmospheric interference. Chapter continuation belongs to actual narratives; inquiry and craft essays keep their own related reading and Notes. Scene breaks and imagery never absorb the reading tools or replace exact destinations.
 
-The range gives the least and most expressive treatment appropriate to each task. Baseline and Peak are design requirements; they do not automatically draw a page. A proposed motif in a row is not an implemented scene.
+The range gives the least and most expressive treatment appropriate to each task. Baseline and Peak are design requirements a drawn page must meet, and a motif named in a row is a proposal until it is drawn.
 
 | Page mode | Dominant use in this world | Baseline | Peak |
 | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ The range gives the least and most expressive treatment appropriate to each task
 | Index | Rows grouped by the actual exploration, collection or book; numbering where supplied. Peak at the index head: its groups marked along one low horizon. | 1 | 2 |
 | Utility | Complete and calm on dark. Peak below the task: grain at full strength under the closing horizon rule. | 0 | 1 |
 
-Intended page-mode exception: Narrative for actual chapter and scene readers, not a blanket family `article` → narrative override. Inquiry and craft essays keep Reading. A narrower selector must be admitted before that exception is implemented; until then the base defaults remain as described in Base’s `docs/page-families.md`.
+Narrative is an intended page-mode exception for actual chapter and scene readers, not a blanket family `article` → narrative override. Inquiry and craft essays keep Reading. A narrower selector, listed under [Still to implement](#still-to-implement), must be admitted before that exception is implemented; until then, Base’s `docs/page-families.md` defaults apply.
 
 Where a manuscript is absent, the reader layout is complete and says plainly what is present; it never pretends the text exists.
 
@@ -121,4 +121,4 @@ These remain design work because the accepted opening uses authored paintings an
 
 **Let an essay remain an essay.** Inquiry and craft writing keep Reading. Actual chapters can earn Narrative and ordered continuation; atmosphere supplies neither a manuscript nor serial fiction in every article, establishes no story canon and gives Home no permanent cosmology.
 
-**Make dark a deliberate expression.** Dark is the default, with a complete light expression rather than a loss of choice. Scene light follows the setting. Interface bloom marks held state and stays clear of text; it does not dictate every character or light source. Captured [tokens](tokens/SOURCE.md) and [fonts](fonts/SOURCE.md) preserve the implementation inputs, not a new design approval.
+**Make dark a deliberate expression.** Dark is the default, with a complete light expression rather than a loss of choice. Scene light follows the setting. Interface bloom marks held state and stays clear of text; it does not dictate every character or light source. Captured [tokens](tokens/SOURCE.md) and [fonts](fonts/SOURCE.md) keep the exact inputs the implementation is built from and carry no new design approval.

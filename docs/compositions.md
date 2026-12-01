@@ -34,4 +34,4 @@ Part of [gazette-theme-nocturne](../README.md).
 
 ## Performance fixture
 
-The painted scene fixture selects Nocturne’s story regions from the composed page. Base measures forward and reverse scrolling through each region and counts the delivered painted-frame requests. The composing workspace chooses the served page and browser conditions. [Theme fixture](../fixtures/performance.json)
+The [painted scene fixture](../fixtures/performance.json) selects Nocturne’s story regions from the composed page. Base measures forward and reverse scrolling through each region and counts the delivered painted-frame requests. The composing workspace chooses the served page and browser conditions.
